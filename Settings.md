@@ -3,6 +3,12 @@ Here, you can customize how the extension works to best suit your reading and tr
 
 ⸻
 
+🗂 Top-level Tabs (v2.0+)
+	•	AI Summary — Basic config, System Prompt, Shortcuts
+	•	Ad Filtering — Lists, strength, sync, site packs
+
+⸻
+
 ⚙️ AI Model Configuration
 	•	Built-in support:
 	•	OpenAI (ChatGPT models)
@@ -50,6 +56,22 @@ Here, you can customize how the extension works to best suit your reading and tr
 	•	The extension UI supports English and Chinese.
 	•	Switch freely in the Settings page.
 	•	All texts in the interface update instantly after switching.
+
+⸻
+
+🔒 Trial Consent (Compliance)
+	•	Trial mode requires consent to send page content via proxy.
+	•	If not consented, the extension blocks trial translation/summarization and opens Settings to ask for consent.
+
+⸻
+
+🛡️ Ad Filtering (beta)
+	•	Enable in the Ad Filtering tab.
+	•	Select lists (EasyList, EasyPrivacy, Fanboy’s) and the Cookie Notice Hiding category.
+	•	Choose strength (Low/Medium/High); Low is conservative and skips placeholder collapsing.
+	•	Click Sync to download or update rules; checked lists auto-sync once.
+	•	Site packs for video ads use session-scoped DNR, scoped by initiator domains to avoid side effects.
+	•	See details: [Ad Filtering](https://github.com/mallocfeng/SummarizerX/wiki/Ad-Filtering)
 
 ⸻
 

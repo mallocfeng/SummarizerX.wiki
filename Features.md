@@ -33,6 +33,7 @@ This page provides a detailed overview of all the main features of SummarizerX A
 	•	A vertical bar visually separates translations for clarity.
 	•	Right-click again and choose “Show original” to return to normal view.
 	•	Supports accurate technical and academic translations, keeping terminology consistent.
+	•	Per-tab menu state — the “Translate full page / Show original” toggle tracks each tab independently (v2.0+).
 
 ⸻
 
@@ -91,6 +92,9 @@ This page provides a detailed overview of all the main features of SummarizerX A
 ⸻
 
 ⚙️ Settings Page Overview
+	•	Two top-level tabs (v2.0+):
+	•	AI Summary — Basic config, System Prompt, Shortcuts
+	•	Ad Filtering — Lists, site packs, sync, strength
 	•	Configure API keys and choose AI providers:
 	•	OpenAI
 	•	DeepSeek
@@ -101,6 +105,16 @@ This page provides a detailed overview of all the main features of SummarizerX A
 	•	Hotkeys for opening the floating panel
 	•	Themes (light/dark/auto)
 	•	UI language (Chinese/English)
+
+⸻
+
+🛡️ Ad Filtering (beta, v2.0+)
+	•	Element-hiding rules (ABP-style cosmetic filters) per site: select global/regional lists like EasyList, EasyPrivacy, Fanboy’s.
+	•	Cookie Notice Hiding category (includes EasyList Cookie General Hide).
+	•	Auto-sync on selection and manual per-list sync; rules stored locally.
+	•	Video ads (site packs): For major news/portal sites (NYTimes, CNN, Reuters, Bloomberg, Guardian, Yahoo, CNET), uses session-scoped DNR to safely redirect ad modules (e.g., Betamax, IMA loader) and block GPT/Amazon/Media.net within initiators.
+	•	Designed to minimize side effects: rules load only while a tab for the site is open.
+	•	Learn more: [Ad Filtering](https://github.com/mallocfeng/SummarizerX/wiki/Ad-Filtering)
 
 ⸻
 
