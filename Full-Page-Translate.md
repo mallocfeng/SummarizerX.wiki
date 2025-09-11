@@ -1,6 +1,6 @@
 Full‑Page Translate
 
-This page explains how the Full‑Page Translate feature works, how to use it effectively, and common tips and troubleshooting. Animated demos are included below.
+This page explains how the Full‑Page Translate feature works, how to use it effectively, and common tips and troubleshooting.
 
 ⸻
 
@@ -25,20 +25,6 @@ Tips
 • For complex layouts (CSS Grid), the extension attempts to align inserted translations with the original elements.
 • If you only need a small portion translated, use selection translate (right‑click after selecting text).
 
-⸻
-
-Animated Demos
-
-• English demo
-![Full‑Page Translate Demo (EN)](media/full-page-translate-en.svg)
-
-• 中文演示
-![全文翻译功能演示（中文）](media/full-page-translate-zh.svg)
-
-You can replace these placeholders with GIFs (same filenames) to show real captures.
-
-⸻
-
 Technical Notes
 
 • Per‑Tab Menu State (v2.0+): The context menu title is updated on tab activation, window focus changes, and page load completion.
@@ -52,4 +38,3 @@ Troubleshooting
 • The menu shows “Show original” on a new tab: Switch tabs once or wait for load; in v2.0+ this is handled automatically per‑tab.
 • Nothing happens on click: Some special pages (chrome://, extension pages, PDF viewer) do not allow content scripts.
 • Performance: Very long pages translate in batches; wait for the progressive reveal to finish.
-
