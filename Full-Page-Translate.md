@@ -1,5 +1,7 @@
 Full‑Page Translate
 
+Last updated: {DT}
+
 This page explains how the Full‑Page Translate feature works, how to use it effectively, and common tips and troubleshooting.
 
 ⸻
