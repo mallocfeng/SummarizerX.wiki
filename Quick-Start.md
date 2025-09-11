@@ -29,6 +29,7 @@ You have two translation options:
 	•	Right-click on the page background → choose Translate full page
 	•	Each paragraph will show the original text followed by its translation, clearly separated by a vertical bar
 	•	To return to normal view, right-click again and choose Show original
+	•	Learn more: [Full‑Page Translate](https://github.com/mallocfeng/SummarizerX/wiki/Full-Page-Translate)
 
 ⸻
 

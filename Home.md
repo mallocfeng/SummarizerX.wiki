@@ -26,6 +26,7 @@ Current beta: v2.0.6 (dev/next)
 📚 Contents
 • [Installation](https://github.com/mallocfeng/SummarizerX/wiki/Installation)
 • [Quick Start](https://github.com/mallocfeng/SummarizerX/wiki/Quick-Start)
+• [Full‑Page Translate](https://github.com/mallocfeng/SummarizerX/wiki/Full-Page-Translate)
 • [Features](https://github.com/mallocfeng/SummarizerX/wiki/Features)
 • [Settings](https://github.com/mallocfeng/SummarizerX/wiki/Settings)
 • [Ad Filtering (beta)](https://github.com/mallocfeng/SummarizerX/wiki/Ad-Filtering)

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#e3f2fd"/>
+      <stop offset="1" stop-color="#fce4ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" fill="#222">
+    <text x="50" y="120" font-size="44" font-weight="700">Full‑Page Translate — Demo Placeholder</text>
+    <text x="50" y="180" font-size="24">Replace this SVG with an animated GIF named</text>
+    <text x="50" y="210" font-size="24">media/full-page-translate-en.gif</text>
+    <text x="50" y="280" font-size="28" font-weight="600">How it looks:</text>
+    <text x="50" y="320" font-size="22">• Right‑click → Translate full page</text>
+    <text x="50" y="350" font-size="22">• Translations appear under each paragraph</text>
+    <text x="50" y="380" font-size="22">• Right‑click → Show original to revert</text>
+    <text x="50" y="450" font-size="20" fill="#555">Tip: Keep file name the same when replacing with your GIF.</text>
+  </g>
+</svg>

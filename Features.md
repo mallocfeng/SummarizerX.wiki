@@ -34,6 +34,7 @@ This page provides a detailed overview of all the main features of SummarizerX A
 	•	Right-click again and choose “Show original” to return to normal view.
 	•	Supports accurate technical and academic translations, keeping terminology consistent.
 	•	Per-tab menu state — the “Translate full page / Show original” toggle tracks each tab independently (v2.0+).
+	•	Learn more: [Full‑Page Translate](https://github.com/mallocfeng/SummarizerX/wiki/Full-Page-Translate)
 
 ⸻
 
